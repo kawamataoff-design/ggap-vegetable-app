@@ -1,0 +1,30 @@
+{
+  "name": "野菜GGAP管理 — GLOBALG.A.P. 栽培・農薬・肥料台帳",
+  "short_name": "野菜GGAP",
+  "description": "GLOBALG.A.P. 野菜部門の栽培管理日誌・農薬/肥料在庫台帳・SDS管理・審査用Excel/PDF出力アプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F7F6",
+  "theme_color": "#1B4332",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
